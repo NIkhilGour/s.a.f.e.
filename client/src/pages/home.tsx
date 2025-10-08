@@ -12,29 +12,29 @@ export default function Home() {
       <section className="relative min-h-[700px] flex items-center justify-center bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-primary-foreground overflow-hidden">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff0a_1px,transparent_1px),linear-gradient(to_bottom,#ffffff0a_1px,transparent_1px)] bg-[size:4rem_4rem]"></div>
         <div className="absolute inset-0 bg-gradient-to-t from-primary/50 to-transparent"></div>
-        
+
         <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-24 text-center">
           <div className="mb-8 inline-flex items-center gap-3 px-6 py-3 rounded-full bg-primary-foreground/10 backdrop-blur-sm border border-primary-foreground/20">
             <Shield className="w-5 h-5" />
             <span className="text-sm font-medium tracking-wide">Professional Safety Consulting</span>
           </div>
-          
+
           <h1 className="font-serif text-5xl sm:text-6xl lg:text-7xl font-bold mb-6 leading-tight" data-testid="text-hero-title">
             S.A.F.E.
           </h1>
-          
+
           <p className="text-2xl sm:text-3xl lg:text-4xl font-medium mb-4 text-primary-foreground/90">
             Safety Awareness For Excellence
           </p>
-          
+
           <p className="text-base sm:text-lg mb-12 text-primary-foreground/70 max-w-3xl mx-auto leading-relaxed">
             Delivering comprehensive safety solutions and training programs to ensure industrial excellence and workplace safety across India
           </p>
-          
+
           <div className="flex flex-wrap gap-4 justify-center">
-            <Button 
-              size="lg" 
-              variant="secondary" 
+            <Button
+              size="lg"
+              variant="secondary"
               className="text-base px-8 py-6 h-auto"
               onClick={scrollToContact}
               data-testid="button-get-started"
@@ -42,9 +42,9 @@ export default function Home() {
               Get Started
               <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
-            <Button 
-              size="lg" 
-              variant="outline" 
+            <Button
+              size="lg"
+              variant="outline"
               className="text-base px-8 py-6 h-auto bg-primary-foreground/10 backdrop-blur-sm border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/20"
               onClick={scrollToContact}
               data-testid="button-contact-us"
@@ -65,7 +65,7 @@ export default function Home() {
               We are dedicated to promoting safety awareness and excellence in industrial environments. Our expert-led programs ensure your workforce operates with the highest safety standards.
             </p>
           </div>
-          
+
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <Card className="hover-elevate transition-all duration-300" data-testid="card-value-expertise">
               <CardContent className="p-8 text-center">
@@ -78,7 +78,7 @@ export default function Home() {
                 </p>
               </CardContent>
             </Card>
-            
+
             <Card className="hover-elevate transition-all duration-300" data-testid="card-value-compliance">
               <CardContent className="p-8 text-center">
                 <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-primary/10 flex items-center justify-center">
@@ -90,7 +90,7 @@ export default function Home() {
                 </p>
               </CardContent>
             </Card>
-            
+
             <Card className="hover-elevate transition-all duration-300" data-testid="card-value-training">
               <CardContent className="p-8 text-center">
                 <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-primary/10 flex items-center justify-center">
@@ -102,7 +102,7 @@ export default function Home() {
                 </p>
               </CardContent>
             </Card>
-            
+
             <Card className="hover-elevate transition-all duration-300" data-testid="card-value-excellence">
               <CardContent className="p-8 text-center">
                 <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-primary/10 flex items-center justify-center">
@@ -128,34 +128,10 @@ export default function Home() {
               Comprehensive safety solutions tailored to your industry needs
             </p>
           </div>
-          
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <Card className="hover-elevate transition-all duration-300" data-testid="card-service-consulting">
-              <CardContent className="p-8">
-                <div className="w-12 h-12 mb-6 rounded-md bg-primary/10 flex items-center justify-center">
-                  <CheckCircle2 className="w-6 h-6 text-primary" />
-                </div>
-                <h3 className="font-serif text-xl font-semibold mb-4 text-foreground">Safety Consulting</h3>
-                <p className="text-muted-foreground leading-relaxed mb-6">
-                  Expert analysis and recommendations to identify hazards, assess risks, and implement effective safety management systems for your organization.
-                </p>
-                <ul className="space-y-3 text-sm text-muted-foreground">
-                  <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 mt-0.5 text-primary flex-shrink-0" />
-                    <span>Risk Assessment & Analysis</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 mt-0.5 text-primary flex-shrink-0" />
-                    <span>Safety Management Systems</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 mt-0.5 text-primary flex-shrink-0" />
-                    <span>Compliance Audits</span>
-                  </li>
-                </ul>
-              </CardContent>
-            </Card>
-            
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
+
+
             <Card className="hover-elevate transition-all duration-300" data-testid="card-service-training">
               <CardContent className="p-8">
                 <div className="w-12 h-12 mb-6 rounded-md bg-primary/10 flex items-center justify-center">
@@ -181,7 +157,7 @@ export default function Home() {
                 </ul>
               </CardContent>
             </Card>
-            
+
             <Card className="hover-elevate transition-all duration-300" data-testid="card-service-implementation">
               <CardContent className="p-8">
                 <div className="w-12 h-12 mb-6 rounded-md bg-primary/10 flex items-center justify-center">
@@ -221,26 +197,26 @@ export default function Home() {
               Trusted partner for safety excellence across industries
             </p>
           </div>
-          
+
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center" data-testid="stat-experience">
               <div className="text-4xl sm:text-5xl font-bold text-primary mb-3">10+</div>
               <p className="text-lg font-medium text-foreground mb-2">Years Experience</p>
               <p className="text-sm text-muted-foreground">In safety consulting</p>
             </div>
-            
+
             <div className="text-center" data-testid="stat-clients">
               <div className="text-4xl sm:text-5xl font-bold text-primary mb-3">500+</div>
               <p className="text-lg font-medium text-foreground mb-2">Training Sessions</p>
               <p className="text-sm text-muted-foreground">Conducted successfully</p>
             </div>
-            
+
             <div className="text-center" data-testid="stat-industries">
               <div className="text-4xl sm:text-5xl font-bold text-primary mb-3">50+</div>
               <p className="text-lg font-medium text-foreground mb-2">Industries Served</p>
               <p className="text-sm text-muted-foreground">Across various sectors</p>
             </div>
-            
+
             <div className="text-center" data-testid="stat-certified">
               <div className="text-4xl sm:text-5xl font-bold text-primary mb-3">100%</div>
               <p className="text-lg font-medium text-foreground mb-2">Certified Programs</p>
@@ -260,13 +236,13 @@ export default function Home() {
               We work with leading organizations to deliver safety excellence across industries
             </p>
           </div>
-          
+
           <div className="grid lg:grid-cols-2 gap-12">
             <div>
               <Card data-testid="card-contact-info">
                 <CardContent className="p-8">
                   <h3 className="font-serif text-2xl font-semibold mb-8 text-foreground">Vedanta - Hindustan Zinc Limited</h3>
-                  
+
                   <div className="space-y-6">
                     <div className="flex items-start gap-4" data-testid="contact-address">
                       <div className="w-12 h-12 rounded-md bg-primary/10 flex items-center justify-center flex-shrink-0">
@@ -281,7 +257,7 @@ export default function Home() {
                         </p>
                       </div>
                     </div>
-                    
+
                     <div className="flex items-start gap-4" data-testid="contact-partnership">
                       <div className="w-12 h-12 rounded-md bg-primary/10 flex items-center justify-center flex-shrink-0">
                         <Award className="w-6 h-6 text-primary" />
@@ -292,7 +268,7 @@ export default function Home() {
                       </div>
                     </div>
                   </div>
-                  
+
                   <div className="mt-8 pt-8 border-t border-border">
                     <h4 className="font-semibold text-foreground mb-3">Company Details</h4>
                     <p className="text-sm text-muted-foreground mb-2">
@@ -305,37 +281,18 @@ export default function Home() {
                 </CardContent>
               </Card>
             </div>
-            
+
             <div>
               <Card data-testid="card-contact-message">
                 <CardContent className="p-8">
                   <h3 className="font-serif text-2xl font-semibold mb-8 text-foreground">Get In Touch</h3>
-                  
-                  <div className="space-y-6">
-                    <div className="bg-muted/50 border border-border rounded-md p-8">
-                      <Shield className="w-16 h-16 mx-auto mb-6 text-primary" />
-                      <h4 className="font-semibold text-foreground mb-4 text-center text-lg">Professional Safety Consulting</h4>
-                      <p className="text-muted-foreground mb-6 leading-relaxed text-center">
-                        For inquiries about our services, training programs, or safety consulting, please visit our office or send us your requirements.
-                      </p>
-                      
-                      <div className="space-y-4">
-                        <div className="flex items-center justify-center gap-3 text-sm">
-                          <MapPin className="w-4 h-4 text-primary" />
-                          <span className="text-muted-foreground">Serving industries across India</span>
-                        </div>
-                        <div className="flex items-center justify-center gap-3 text-sm">
-                          <Mail className="w-4 h-4 text-primary" />
-                          <span className="text-muted-foreground">Contact us for safety training consultation</span>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-primary/5 border border-primary/20 rounded-md p-6">
-                      <h4 className="font-semibold text-foreground mb-3 text-sm">Office Hours</h4>
-                      <p className="text-sm text-muted-foreground mb-2">Monday - Friday: 9:00 AM - 6:00 PM</p>
-                      <p className="text-sm text-muted-foreground">Saturday: 9:00 AM - 1:00 PM</p>
-                    </div>
+
+
+                  <div className="bg-primary/5 border border-primary/20 rounded-md p-6">
+                    <h4 className="font-semibold text-foreground mb-3 text-sm">Office Hours</h4>
+                    <p className="text-sm text-muted-foreground mb-2">Monday - Friday: 9:00 AM - 6:00 PM</p>
+                    <p className="text-sm text-muted-foreground">Saturday: 9:00 AM - 1:00 PM</p>
+
                   </div>
                 </CardContent>
               </Card>
@@ -356,7 +313,7 @@ export default function Home() {
                 Safety Awareness For Excellence - Your trusted partner in building safer workplaces and fostering a culture of safety excellence.
               </p>
             </div>
-            
+
             <div>
               <h4 className="font-semibold text-foreground mb-4">Quick Links</h4>
               <ul className="space-y-2 text-muted-foreground">
@@ -365,18 +322,18 @@ export default function Home() {
                 <li><a href="#contact" className="hover:text-primary transition-colors">Contact</a></li>
               </ul>
             </div>
-            
+
             <div>
               <h4 className="font-semibold text-foreground mb-4">Services</h4>
               <ul className="space-y-2 text-muted-foreground">
-                <li>Safety Consulting</li>
+
                 <li>Training Programs</li>
                 <li>Implementation Support</li>
                 <li>Compliance Audits</li>
               </ul>
             </div>
           </div>
-          
+
           <div className="pt-8 border-t border-border text-center text-sm text-muted-foreground">
             <p>&copy; {new Date().getFullYear()} S.A.F.E. - Safety Awareness For Excellence. All rights reserved.</p>
           </div>
