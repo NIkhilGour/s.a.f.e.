@@ -27,10 +27,6 @@ export default function Home() {
             Safety Awareness For Excellence
           </p>
           
-          <p className="text-lg sm:text-xl mb-8 text-primary-foreground/80 max-w-2xl mx-auto">
-            Led by <span className="font-semibold">Ankit Rathore</span>
-          </p>
-          
           <p className="text-base sm:text-lg mb-12 text-primary-foreground/70 max-w-3xl mx-auto leading-relaxed">
             Delivering comprehensive safety solutions and training programs to ensure industrial excellence and workplace safety across India
           </p>
@@ -258,10 +254,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 text-foreground" data-testid="text-contact-title">
-              Get In Touch
+              Our Partner Companies
             </h2>
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-              Ready to enhance your workplace safety? Contact us today for a consultation
+              We work with leading organizations to deliver safety excellence across industries
             </p>
           </div>
           
@@ -269,7 +265,7 @@ export default function Home() {
             <div>
               <Card data-testid="card-contact-info">
                 <CardContent className="p-8">
-                  <h3 className="font-serif text-2xl font-semibold mb-8 text-foreground">Contact Information</h3>
+                  <h3 className="font-serif text-2xl font-semibold mb-8 text-foreground">Vedanta - Hindustan Zinc Limited</h3>
                   
                   <div className="space-y-6">
                     <div className="flex items-start gap-4" data-testid="contact-address">
@@ -277,7 +273,7 @@ export default function Home() {
                         <MapPin className="w-6 h-6 text-primary" />
                       </div>
                       <div>
-                        <h4 className="font-semibold text-foreground mb-2">Office Address</h4>
+                        <h4 className="font-semibold text-foreground mb-2">Head Office</h4>
                         <p className="text-muted-foreground leading-relaxed">
                           Vashad Bhawan<br />
                           Udaipur - 313004<br />
@@ -286,19 +282,19 @@ export default function Home() {
                       </div>
                     </div>
                     
-                    <div className="flex items-start gap-4" data-testid="contact-owner">
+                    <div className="flex items-start gap-4" data-testid="contact-partnership">
                       <div className="w-12 h-12 rounded-md bg-primary/10 flex items-center justify-center flex-shrink-0">
-                        <Users className="w-6 h-6 text-primary" />
+                        <Award className="w-6 h-6 text-primary" />
                       </div>
                       <div>
-                        <h4 className="font-semibold text-foreground mb-2">Proprietor</h4>
-                        <p className="text-muted-foreground">Ankit Rathore</p>
+                        <h4 className="font-semibold text-foreground mb-2">Partnership</h4>
+                        <p className="text-muted-foreground">Safety Training & Consultation Partner</p>
                       </div>
                     </div>
                   </div>
                   
                   <div className="mt-8 pt-8 border-t border-border">
-                    <h4 className="font-semibold text-foreground mb-3">Business Registration</h4>
+                    <h4 className="font-semibold text-foreground mb-3">Company Details</h4>
                     <p className="text-sm text-muted-foreground mb-2">
                       GSTIN: 08AAACH7354K1ZB
                     </p>
@@ -326,11 +322,11 @@ export default function Home() {
                       <div className="space-y-4">
                         <div className="flex items-center justify-center gap-3 text-sm">
                           <MapPin className="w-4 h-4 text-primary" />
-                          <span className="text-muted-foreground">Visit us at Vashad Bhawan, Udaipur</span>
+                          <span className="text-muted-foreground">Serving industries across India</span>
                         </div>
                         <div className="flex items-center justify-center gap-3 text-sm">
                           <Mail className="w-4 h-4 text-primary" />
-                          <span className="text-muted-foreground">Write to us for detailed information</span>
+                          <span className="text-muted-foreground">Contact us for safety training consultation</span>
                         </div>
                       </div>
                     </div>
@@ -382,7 +378,7 @@ export default function Home() {
           </div>
           
           <div className="pt-8 border-t border-border text-center text-sm text-muted-foreground">
-            <p>&copy; {new Date().getFullYear()} S.A.F.E. - Safety Awareness For Excellence. Led by Ankit Rathore. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} S.A.F.E. - Safety Awareness For Excellence. All rights reserved.</p>
           </div>
         </div>
       </footer>
